@@ -1,5 +1,5 @@
 # 💫 About Me:
-freeload <br>fullstack Dev<br>working on  nothing :3
+freeloader <br>fullstack Dev<br>working on  nothing :3
 
 
 ## 🌐 Socials:
